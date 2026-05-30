@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        180deg,
+        #0F172A,
+        #1E293B
+    );
+}
+
+.card {
+    width: 90%;
+    max-width: 450px;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 24px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+    animation: cardAppear 0.5s ease;
+    
+}
+
+button {
+    margin: 8px;
+
+    padding: 14px 24px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    transition: all 0.25s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+.card {
+    transition: all 0.4s ease;
+}
+
+.hidden {
+    opacity: 0;
+    transform: scale(0.95);
+}
+button {
+    transition: all 0.3s ease;
+}
+.btn-yes {
+    background: #22C55E;
+    color: white;
+}
+
+.btn-secondary {
+    background: #E5E7EB;
+    color: #374151;
+}
+#signature {
+    margin-top: 30px;
+
+    font-size: 12px;
+
+    color: #94A3B8;
+
+    text-align: center;
+}
+@keyframes cardAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
